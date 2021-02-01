@@ -28,12 +28,15 @@ RestClient.get "https://api.datorss.com/tokens/current", { Authorization: "Token
 ``` json
 {
   "data": {
-    "id": "f1af9186-36a7-4320-b533-570d8944b2dd",
+    "id": "c50bc253-9a49-48b6-aee7-a93782a108a6",
     "type": "token",
     "attributes": {
-      "key": "UQ4sLxr1tXBX4c2e3GiG6Q2LzG7yMRuhi-LGDJqB0kJjXVtYKVyrTMyP2HtTyZpEuD71rvJy9Tn4SmHBtiimHg",
-      "expires_at": 1554804514,
-      "active": true
+      "key": "AoaNW3PnEplDB8mLqghiXMcfons_BOUqNeJe1iy9bwsdijqNcE3BBkzXSNYjZ4ROYf1zevKzC4e-Q7JgYd3Gtg",
+      "expires_at": 1612175284,
+      "active": true,
+      "permissions": [
+        "read"
+      ]
     }
   }
 }
