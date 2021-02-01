@@ -1,6 +1,6 @@
 RSS is a type of web feed that allows users and applications to access updates to online content in a standardized, computer-readable format — RSS Wiki.
 
-**Feeds can be created only with a PERMANENT TOKEN**
+**Feeds can be created only with a write permissions token**
 
 All feeds have some of the following properties, with required properties in bold:
 
