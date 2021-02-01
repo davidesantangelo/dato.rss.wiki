@@ -1,5 +1,8 @@
 dato.rss API uses OAuth 2.0 token for user authorization and API authentication. Applications must be authorized and authenticated before they can fetch data.
 
+PERMISSIONS
+
+
 #### GET TOKEN ( expires in 2 hours )
 
     # POST /tokens
