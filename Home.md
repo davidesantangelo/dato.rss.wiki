@@ -7,7 +7,7 @@ dato.rss simplifies how you handle RSS, Atom, or JSON feeds. You can add and kee
 
 ## Schema
 
-All API access is over HTTPS, and accessed from https://api.datorss.com. All data is sent and received as JSON.
+All API access is over HTTPS, and accessed from https://datorss.com/api. All data is sent and received as JSON.
 
 ``` console
 Content-Type: application/json; charset=utf-8
