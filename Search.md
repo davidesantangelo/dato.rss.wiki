@@ -2,7 +2,7 @@
 #### SEARCH ENTRIES
 
 ``` ruby
-RestClient.get "https://datorss.com/api/searches?q={query}", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://datorss.com/api/search/entries?q={query}", { Authorization: "Token #{TOKEN}" }
 ```
 
 ```json
@@ -68,4 +68,30 @@ RestClient.get "https://datorss.com/api/searches?q={query}", { Authorization: "T
     },
  ...
 ]
+```
+
+#### SEARCH FEEDS
+
+``` ruby
+RestClient.get "https://datorss.com/api/search/feeds?q={query}", { Authorization: "Token #{TOKEN}" }
+```
+
+```json
+{
+  "data": [
+    {
+      "id": "acfdd538-afd9-4a7d-b3a8-2df1d4eb4342",
+      "type": "feed",
+      "attributes": {
+        "title": "il Giornale",
+        "description": "il Giornale",
+        "url": "http://www.ilgiornale.it/feed.xml",
+        "status": "enabled",
+        "entries_count": 79,
+        "last_import_at": 1612249210,
+        "rank": 91.0
+      }
+    }
+  ]
+}
 ```
