@@ -24,7 +24,7 @@ last_import_at | the datetime of last import.
     # GET /feeds
 
 ``` ruby
-RestClient.get "https://datorss.com/api/feeds", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/feeds", { Authorization: "Token #{TOKEN}" }
 ```
 
 ```json
@@ -63,7 +63,7 @@ RestClient.get "https://datorss.com/api/feeds", { Authorization: "Token #{TOKEN}
     # GET /feeds/:id
 
 ``` ruby
-RestClient.get "https://datorss.com/api/feeds/{id}", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/feeds/{id}", { Authorization: "Token #{TOKEN}" }
 ```
 
 #### CREATE FEED
@@ -74,7 +74,7 @@ payload = { url: "http://www.repubblica.it/rss/homepage/rss2.0.xml" }.to_json
 
 headers = { Authorization: "Token #{TOKEN}", content_type: :json, accept: :json }
 
-RestClient.post("https://datorss.com/api/feeds", payload, headers)
+RestClient.post("https://<your.host>/api/feeds", payload, headers)
 ```
 
 #### POPULAR FEEDS
@@ -82,5 +82,5 @@ RestClient.post("https://datorss.com/api/feeds", payload, headers)
     # GET /feeds/popular
 
 ``` ruby
-RestClient.get "https://datorss.com/api/feeds/popular", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/feeds/popular", { Authorization: "Token #{TOKEN}" }
 ```
