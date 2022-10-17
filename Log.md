@@ -18,7 +18,7 @@ updated_at | The update row DateTime.
     # GET /feeds/:feed_id/logs
 
 ``` ruby
-RestClient.get "https://datorss.com/api/feeds/:feed_id/logs", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/feeds/:feed_id/logs", { Authorization: "Token #{TOKEN}" }
 ```
 
 ```json
@@ -67,7 +67,7 @@ RestClient.get "https://datorss.com/api/feeds/:feed_id/logs", { Authorization: "
     # GET /feeds/:feed_id/logs/:id
 
 ``` ruby
-RestClient.get "https://datorss.com/api/feeds/:feed_id/logs/:id", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/feeds/:feed_id/logs/:id", { Authorization: "Token #{TOKEN}" }
 ```
 
 ```json
