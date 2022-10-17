@@ -22,7 +22,7 @@ payload = { "url":"https://webhook.site/", "events": ["entry_created"] }.to_json
 
 headers = { Authorization: "Token #{TOKEN}", content_type: :json, accept: :json }
 
-RestClient.post("https://datorss.com/api/webhooks", payload, headers)
+RestClient.post("https://<your.host>/api/webhooks", payload, headers)
 ```
 
 #### SHOW WEBHOOK
@@ -33,7 +33,7 @@ RestClient.post("https://datorss.com/api/webhooks", payload, headers)
 
 headers = { Authorization: "Token #{TOKEN}", content_type: :json, accept: :json }
 
-RestClient.get "https://datorss.com/api/webhooks/{id}", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/webhooks/{id}", { Authorization: "Token #{TOKEN}" }
 ```
 
 #### DELETE WEBHOOK
@@ -44,6 +44,6 @@ RestClient.get "https://datorss.com/api/webhooks/{id}", { Authorization: "Token 
 
 headers = { Authorization: "Token #{TOKEN}", content_type: :json, accept: :json }
 
-RestClient.delete "https://datorss.com/api/webhooks/{id}", { Authorization: "Token #{TOKEN}" }
+RestClient.delete "https://<your.host>/api/webhooks/{id}", { Authorization: "Token #{TOKEN}" }
 ```
 
