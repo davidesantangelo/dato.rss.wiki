@@ -9,7 +9,7 @@ permissions let you specify exactly what type of access you need. Permissions li
     # POST /tokens
     
 ``` ruby
-RestClient.post "https://datorss.com/api/tokens", {}
+RestClient.post "https://<your.host>/api/tokens", {}
 ```
 
 #### REFRESH TOKEN
@@ -17,7 +17,7 @@ RestClient.post "https://datorss.com/api/tokens", {}
     # POST /tokens/refresh
     
 ``` ruby
-RestClient.post "https://datorss.com/api/tokens/refresh", {}, { Authorization: "Token #{TOKEN}" }
+RestClient.post "https://<your.host>/api/tokens/refresh", {}, { Authorization: "Token #{TOKEN}" }
 ```
 
 #### CURRENT TOKEN
@@ -25,7 +25,7 @@ RestClient.post "https://datorss.com/api/tokens/refresh", {}, { Authorization: "
     # GET /tokens/current
     
 ``` ruby
-RestClient.get "https://datorss.com/api/tokens/current", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/tokens/current", { Authorization: "Token #{TOKEN}" }
 ```
 
 #### RESPONSE ( get, refresh and current )
