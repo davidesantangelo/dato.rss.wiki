@@ -2,7 +2,7 @@
 #### SEARCH ENTRIES
 
 ``` ruby
-RestClient.get "https://datorss.com/api/search/entries?q={query}", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/search/entries?q={query}", { Authorization: "Token #{TOKEN}" }
 ```
 
 ```json
@@ -73,7 +73,7 @@ RestClient.get "https://datorss.com/api/search/entries?q={query}", { Authorizati
 #### SEARCH FEEDS
 
 ``` ruby
-RestClient.get "https://datorss.com/api/search/feeds?q={query}", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<your.host>/api/search/feeds?q={query}", { Authorization: "Token #{TOKEN}" }
 ```
 
 ```json
